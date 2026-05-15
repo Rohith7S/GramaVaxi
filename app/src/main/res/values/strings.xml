@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Grama-Vaxi</string>
+    <string name="login_title">Farmer Login</string>
+    <string name="login_subtitle">Create or open a farmer account. Each farmer sees only their own animals.</string>
+    <string name="farmer_name">Farmer name</string>
+    <string name="village_name">Village name</string>
+    <string name="login_phone">Phone number</string>
+    <string name="login_password">Password</string>
+    <string name="login">Login</string>
+    <string name="create_account">Create Account</string>
+    <string name="logout">Logout</string>
+    <string name="login_required">Enter phone number and password.</string>
+    <string name="register_required">Enter farmer name, village, phone number, and password.</string>
+    <string name="login_failed">No matching farmer account found.</string>
+    <string name="account_exists">An account already exists for this phone number.</string>
+    <string name="dashboard_title">Dashboard</string>
+    <string name="ledger_title">Animal Ledger</string>
+    <string name="calendar_title">Vaccine Calendar</string>
+    <string name="disease_title">Disease Report</string>
+    <string name="notifications_title">Alerts</string>
+    <string name="add_animal">Add Animal</string>
+    <string name="report_sick">Report Sick</string>
+    <string name="total_animals">Total Animals</string>
+    <string name="due_soon">Due Soon</string>
+    <string name="sick_count">Sick</string>
+    <string name="recent_animals">Recent Animals</string>
+    <string name="camp_banner">Doctor camp at Temple Square tomorrow. Keep vaccination cards ready.</string>
+    <string name="animal_name">Animal name</string>
+    <string name="unique_animal_id_value">Animal ID: %1$s</string>
+    <string name="breed">Breed</string>
+    <string name="age">Age in years</string>
+    <string name="owner_phone">Farmer phone number for SMS alerts</string>
+    <string name="animal_type">Animal type</string>
+    <string name="choose_photo">Choose photo</string>
+    <string name="last_vaccination">Last vaccination</string>
+    <string name="next_shot">Next shot:</string>
+    <string name="next_shot_preview">Next shot: %1$s</string>
+    <string name="save_animal">Save Animal</string>
+    <string name="animal_saved">Animal saved and reminder scheduled</string>
+    <string name="fill_required_fields">Please enter name, breed, age, and phone number.</string>
+    <string name="empty_animals">No animals registered yet. Add the first animal to start a health card.</string>
+    <string name="empty_calendar">Vaccination dates will appear after animals are registered.</string>
+    <string name="calendar_row">%1$s\nDue: %2$s\nStatus: %3$s</string>
+    <string name="status_ok">OK</string>
+    <string name="status_due">Due soon</string>
+    <string name="status_overdue">Overdue</string>
+    <string name="status_sick">Sick</string>
+    <string name="select_animal">Select animal</string>
+    <string name="symptoms">Symptoms</string>
+    <string name="notes">Notes for vet</string>
+    <string name="submit_report">Send Vet Report</string>
+    <string name="report_sent">Simulated vet alert sent. Animal marked sick.</string>
+    <string name="no_animals_for_report">Add an animal before reporting sickness.</string>
+    <string name="choose_symptom">Choose at least one symptom.</string>
+    <string name="fever">Fever</string>
+    <string name="not_eating">Not eating</string>
+    <string name="limping">Limping</string>
+    <string name="diarrhea">Diarrhea</string>
+    <string name="wound">Wound</string>
+    <string name="swelling">Swelling</string>
+    <string name="notification_title">Vaccination due in 3 days</string>
+    <string name="notification_message">%1$s needs a shot on %2$s. Camp at Temple Square.</string>
+    <string name="sms_permission_missing_title">SMS permission needed</string>
+    <string name="sms_permission_missing_body">Allow SMS permission so vaccination alerts can be sent by text message.</string>
+    <string name="sms_failed_title">SMS alert failed</string>
+    <string name="sms_failed_body">Please check the farmer phone number and SIM/SMS support on this device.</string>
+    <string name="vaccine_reminder_channel">Vaccine reminders</string>
+    <string name="vaccine_reminder_channel_desc">Alerts for upcoming livestock vaccination dates</string>
+    <string name="notification_center_body">Camp alerts and vaccination reminders are scheduled locally on this phone. Registered animals receive alerts three days before their next shot.</string>
+    <string name="language_title">App language</string>
+    <string name="customer_feedback_title">Customer Feedback</string>
+    <string name="feedback_name">Your name or village</string>
+    <string name="feedback_rating">Rate this app</string>
+    <string name="feedback_message">Write your feedback</string>
+    <string name="submit_feedback">Submit Feedback</string>
+    <string name="feedback_required">Please write feedback before submitting.</string>
+    <string name="feedback_saved">Feedback saved. Thank you.</string>
+    <string name="no_feedback_yet">No feedback submitted yet.</string>
+    <string name="anonymous_feedback">Anonymous</string>
+    <string name="latest_feedback">Latest feedback from %1$s\nRating: %2$d/5\n%3$s</string>
+    <string-array name="language_options">
+        <item>English</item>
+        <item>Kannada</item>
+    </string-array>
+    <string-array name="animal_types">
+        <item>Goat / ಮೇಕೆ</item>
+        <item>Sheep / ಕುರಿ</item>
+        <item>Cow / ಹಸು</item>
+        <item>Buffalo / ಎಮ್ಮೆ</item>
+    </string-array>
+</resources>

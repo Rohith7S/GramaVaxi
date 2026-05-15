@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@id/dashboardFragment"
+        android:icon="@drawable/ic_dashboard"
+        android:title="@string/dashboard_title" />
+    <item
+        android:id="@id/animalLedgerFragment"
+        android:icon="@drawable/ic_ledger"
+        android:title="@string/ledger_title" />
+    <item
+        android:id="@id/vaccineCalendarFragment"
+        android:icon="@drawable/ic_calendar"
+        android:title="@string/calendar_title" />
+    <item
+        android:id="@id/diseaseReportFragment"
+        android:icon="@drawable/ic_report"
+        android:title="@string/disease_title" />
+    <item
+        android:id="@id/notificationCenterFragment"
+        android:icon="@drawable/ic_notification"
+        android:title="@string/notifications_title" />
+</menu>

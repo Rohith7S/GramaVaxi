@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.gramavaxi.ui.auth.LoginFragment"
+        android:label="@string/login_title">
+        <action
+            android:id="@+id/action_login_to_dashboard"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/loginFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.gramavaxi.ui.dashboard.DashboardFragment"
+        android:label="@string/dashboard_title">
+        <action
+            android:id="@+id/action_dashboard_to_registerAnimal"
+            app:destination="@id/registerAnimalFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/animalLedgerFragment"
+        android:name="com.gramavaxi.ui.ledger.AnimalLedgerFragment"
+        android:label="@string/ledger_title">
+        <action
+            android:id="@+id/action_ledger_to_registerAnimal"
+            app:destination="@id/registerAnimalFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerAnimalFragment"
+        android:name="com.gramavaxi.ui.ledger.RegisterAnimalFragment"
+        android:label="@string/add_animal" />
+
+    <fragment
+        android:id="@+id/vaccineCalendarFragment"
+        android:name="com.gramavaxi.ui.calendar.VaccineCalendarFragment"
+        android:label="@string/calendar_title" />
+
+    <fragment
+        android:id="@+id/diseaseReportFragment"
+        android:name="com.gramavaxi.ui.disease.DiseaseReportFragment"
+        android:label="@string/disease_title" />
+
+    <fragment
+        android:id="@+id/notificationCenterFragment"
+        android:name="com.gramavaxi.ui.notifications.NotificationCenterFragment"
+        android:label="@string/notifications_title" />
+</navigation>
